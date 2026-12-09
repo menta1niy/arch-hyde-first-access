@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+*.AppImage
+*.pkg.tar.*
+*.zip
+*.env
+local.conf
+.env*
+secrets/
+backups/
+*.key
+*.pem
